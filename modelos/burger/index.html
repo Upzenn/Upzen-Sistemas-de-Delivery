@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dobra Smash — Hambúrgueres na chapa</title>
+<meta name="description" content="Monte seu smash por camadas ou escolha um lanche da Dobra. Hambúrgueres, fritas e shakes em um cardápio de demonstração da Upzen.">
+<meta name="theme-color" content="#ffbf21">
+<link rel="icon" href="assets/dobra.svg">
+<link rel="stylesheet" href="dobra.css">
+<link rel="stylesheet" href="pedido.css">
+<script defer src="menu.js"></script>
+<script defer src="pedido.js"></script>
+<script defer src="dobra.js"></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none"><defs>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7Zm4 2V6a4 4 0 1 1 8 0v3"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><path d="M20 20l-5-5M17 10a7 7 0 1 0-14 0 7 7 0 1 0 14 0"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V4M5 11l7-7 7 7"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path d="M8 8h13v13H8zM3 15V3h12"/></symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><path d="M12 6v6l4 2M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0ZM15 10a3 3 0 1 0-6 0 3 3 0 0 0 6 0"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5z M2 13l10 5 10-5 M2 17l10 5 10-5"/></symbol>
+<symbol id="i-random" viewBox="0 0 24 24"><path d="M3 6h2c6 0 6 12 13 12h3m-3-3 3 3-3 3M3 18h2q2 0 4-3M14 9q2-3 4-3h3m-3-3 3 3-3 3"/></symbol>
+<symbol id="i-press" viewBox="0 0 24 24"><path d="M4 12h16M12 2v6M8 4l4 4 4-4M12 22v-6m-4 4 4-4 4 4"/></symbol>
+<g id="brand" fill="currentColor"><g transform="translate(47 0) skewX(-10)" fill-rule="evenodd">
+ <path d="M1 5h94Q184 5 184 91v66q0 88-89 88H1Zm73 57v126h12q23 0 23-28V90q0-28-23-28Z"/>
+ <path d="M282 1q95 0 95 91v66q0 91-95 91t-95-91V92q0-91 95-91Zm0 57q-20 0-20 27v80q0 27 20 27t20-27V85q0-27-20-27Z"/>
+ <path d="M383 5h105q75 0 75 60 0 43-37 53 44 7 44 57 0 70-78 70H383Zm73 51v42h12q21 0 21-22 0-20-21-20Zm0 91v47h15q24 0 24-24 0-23-24-23Z"/>
+ <path d="M574 5h103q85 0 85 75 0 49-43 67l43 98h-79l-30-83h-5v83h-74Zm74 55v53h15q23 0 23-27 0-26-23-26Z"/>
+ <path d="M806 5h105l50 240h-76l-5-34h-47l-6 34h-72Zm51 53-15 100h30Z"/>
+</g></g>
+<g id="mascot"><g stroke="currentColor" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" fill="none" transform="rotate(-12 52 40)">
+ <path d="M21 41C20 22 35 10 56 10S93 22 92 41Q55 47 21 41Z"/>
+ <path d="M22 49h69M21 57Q42 60 55 58L75 65l6-7 11-1Q93 72 76 73H37Q20 73 21 57Z"/>
+ <path d="M22 50Q16 54 22 56M90 50Q97 54 91 56M40 12Q30 4 18 8q-6 3 2 11L1 13q2 19 24 13"/>
+ <path d="M49 29Q48 24 51 23M71 29Q71 24 74 23M51 34Q60 41 68 32M7 35l7 1M2 43h11M6 51h8M39 19l-3 2M58 16h3"/>
+</g></g>
+</defs></svg>
+<a href="#cardapio" class="skip">Pular para o cardápio</a>
+<header class="header"><div class="container header-in">
+  <a class="logo" href="#inicio" aria-label="Dobra Smash, início"><svg class="mascot" aria-hidden="true" viewBox="0 0 100 86"><use href="#mascot"/></svg><svg viewBox="0 0 1014 250" class="brand" aria-hidden="true"><use href="#brand"/></svg></a>
+  <nav id="nav" aria-label="Principal"><a href="#cardapio">Cardápio</a><button data-build>Monte o seu</button><a href="#casa">A casa</a></nav>
+  <button class="my-bag" data-bag aria-haspopup="dialog" ><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg><span>Sacola </span><b>0</b><span class="sr" id="units"> itens</span></button>
+  <button id="toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+</div></header>
+<main>
+<section id="inicio" class="billboard">
+  <div class="grain"></div>
+  <div class="container poster">
+    <h1><span class="sr">Dobra Smash</span><svg viewBox="0 0 1014 250" class="brand" aria-hidden="true"><use href="#brand"/></svg></h1>
+    <div class="shine" aria-hidden="true"></div>
+    <div class="portrait">
+      <div class="cast"></div>
+      <button class="hero-burger" aria-label="Abrir o hambúrguer em camadas e montar o seu" data-build aria-haspopup="dialog"><img src="assets/especial.webp" width="1240" height="1133" alt="Dois smash com muito cheddar, cebola e picles no brioche" draggable="false" fetchpriority="high"></button>
+      <button class="seal" data-item="0" aria-haspopup="dialog" style="--edge:polygon(100.0% 50.0%,95.4% 56.0%,98.3% 62.9%,92.3% 67.5%,93.3% 75.0%,86.3% 77.9%,85.4% 85.4%,77.9% 86.3%,75.0% 93.3%,67.5% 92.3%,62.9% 98.3%,56.0% 95.4%,50.0% 100.0%,44.0% 95.4%,37.1% 98.3%,32.5% 92.3%,25.0% 93.3%,22.1% 86.3%,14.6% 85.4%,13.7% 77.9%,6.7% 75.0%,7.7% 67.5%,1.7% 62.9%,4.6% 56.0%,0.0% 50.0%,4.6% 44.0%,1.7% 37.1%,7.7% 32.5%,6.7% 25.0%,13.7% 22.1%,14.6% 14.6%,22.1% 13.7%,25.0% 6.7%,32.5% 7.7%,37.1% 1.7%,44.0% 4.6%,50.0% 0.0%,56.0% 4.6%,62.9% 1.7%,67.5% 7.7%,75.0% 6.7%,77.9% 13.7%,85.4% 14.6%,86.3% 22.1%,93.3% 25.0%,92.3% 32.5%,98.3% 37.1%,95.4% 44.0%)"><span>R$ <b>36<small>,90</small></b></span></button>
+      <svg class="spark" viewBox="0 0 72 78" aria-hidden="true"><path d="M68 37C49 15 43 3 47 2c5-3 9 5 21 35ZM52 52C21 28 8 25 12 19c4-8 19 5 40 33ZM38 68C7 59-2 62 1 68s12 0 37 0Z"/></svg>
+    </div>
+    <div class="order">
+      <h2>Duplo da casa</h2>
+      <p>Dois smash de 90 g, cheddar em dobro, cebola na chapa, picles e molho Dobra.</p>
+      <button class="action hero-action" data-item="0" aria-haspopup="dialog">Quero esse <svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
+    </div>
+    <div class="invite">
+      <button data-build class="scribble" aria-haspopup="dialog"><svg aria-hidden="true" class="curve" viewBox="0 0 153 90"><path d="M148 83C141 62 103 34 97 53C93 67 130 67 110 44Q81 12 5 17m25-14L4 17l21 19"/></svg>Abre pra ver<br>as camadas!</button>
+      <button class="action wire" data-build aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg> Monte o seu</button>
+    </div>
+    <a class="explore" href="#cardapio"><svg class="ic" aria-hidden="true"><use href="#i-down"/></svg> Ver cardápio</a>
+  </div>
+  <div class="race" aria-hidden="true"></div>
+</section>
+<section id="cardapio" class="container board">
+ <div class="board-head"><h2>Cardápio</h2>
+ <label class="search"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><input type="search" aria-label="Buscar no cardápio" placeholder="Buscar no cardápio" maxlength="70"></label>
+ </div>
+ <div class="filters" role="group" aria-label="Categorias">
+  <button data-cat="0" aria-pressed="true">Tudo</button>
+  <button data-cat="1" aria-pressed="false">Burgers</button>
+  <button data-cat="2" aria-pressed="false">Porções</button>
+  <button data-cat="3" aria-pressed="false">Bebidas</button>
+ </div>
+ <p id="results" class="sr" role="status"></p>
+ <div id="products"></div>
+ <aside class="challenge"><div><h3>Qual é a sua Dobra?</h3><p>Escolha a altura do lanche e combine os ingredientes.</p></div><button data-build class="action" aria-haspopup="dialog">Montar do zero <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button></aside>
+</section>
+<section id="casa" class="house">
+  <div class="photo"><img src="assets/chapa.webp" loading="lazy" alt="Espátula prensando um smash na chapa quente"></div>
+  <div class="story">
+    <svg class="mascot" aria-hidden="true" viewBox="0 0 100 86"><use href="#mascot"/></svg>
+    <h2>O segredo tá<br>na crosta.</h2>
+    <p>A carne chega na chapa em bolinhas de 90 g. A gente prensa uma por vez, deixa as bordas ficarem crocantes e vira uma única vez. Aí vem o cheddar. No Duplo, essa história se repete.</p>
+    <dl>
+     <div><dt><svg class="ic" aria-hidden="true"><use href="#i-time"/></svg>Horário</dt><dd>Terça a domingo<br>das 18h às 23h</dd></div>
+     <div><dt><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Retirada</dt><dd>Rua 8, 42 · Setor Oeste<br>Goiânia, GO</dd></div>
+    </dl>
+    <button class="action light" data-build>Montar meu smash <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  </div>
+</section>
+</main>
+<footer><div class="race"></div><div class="container foot">
+ <a class="logo" href="#inicio" aria-label="Dobra Smash, início"><svg class="mascot" aria-hidden="true" viewBox="0 0 100 86"><use href="#mascot"/></svg><svg viewBox="0 0 1014 250" class="brand" aria-hidden="true"><use href="#brand"/></svg></a>
+ <p>Modelo criado pela UPZEN. Endereço ilustrativo e pedidos simulados.</p>
+ <a class="up" href="#inicio" aria-label="Voltar ao topo"><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></a>
+</div></footer>
+<button data-bag id="bar" hidden aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg><span>Ver sacola</span><b></b></button>
+
+<dialog id="builder" aria-labelledby="make-title">
+ <div class="factory">
+  <div class="factory-head"><span class="logo"><svg class="mascot" aria-hidden="true" viewBox="0 0 100 86"><use href="#mascot"/></svg><svg viewBox="0 0 1014 250" class="brand" aria-hidden="true"><use href="#brand"/></svg></span><button class="leave">Voltar <svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <div class="workbench">
+   <div class="exploded">
+     <div class="stage">
+       <div id="tower" role="img" aria-label="Montagem do seu lanche"></div>
+     </div>
+     <button id="compress" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-press"/></svg><span>Juntar camadas</span></button>
+   </div>
+   <div class="ticket">
+     <div class="settings">
+       <h2 id="make-title" tabindex="-1">Monte o seu</h2>
+       <p>Pão de brioche e molho Dobra já estão no lanche. Cada smash vem com cheddar.</p>
+       <fieldset><legend>Quantos smash?</legend><div id="height"></div></fieldset>
+       <fieldset><legend>O que mais vai dentro?</legend>
+        <div id="addons"></div>
+       </fieldset>
+       <div class="tools"><button type="button" id="shuffle"><svg class="ic" aria-hidden="true"><use href="#i-random"/></svg> Me surpreenda</button><button type="button" id="reset">Voltar ao Duplo</button></div>
+     </div>
+     <div class="ticket-end">
+      <div aria-live="polite"><span>Seu smash</span><strong id="total"></strong></div>
+      <button id="review" class="action">Revisar <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+     </div>
+   </div>
+  </div>
+ </div>
+</dialog>
+</body></html>

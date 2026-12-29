@@ -1,16 +1,13 @@
-# UPZEN — Website
+# UPZEN
 
-## Só precisa editar `config.js`
+Site de apresentação da Upzen com painel 3D, personalização de cardápio e seis modelos interativos.
 
-Troque os 6 links no arquivo `config.js`. Os botões já ficam ativos e apontam diretamente para os links definidos ali.
+## Abrir e editar
 
-- Instagram
-- WhatsApp
-- Açaí SPACE
-- Hamburgueria
-- Pizzaria
-- Confeitaria
+Abra `index.html` no navegador. Os contatos ficam em `config.js` e o catálogo de prévias em `catalog.js`. Veja as [instruções de edição](LEIA-ME.md) para alterar as lojas, o painel e as versões portáteis.
 
-Não é necessário editar HTML, CSS ou JavaScript.
+## Publicar
 
-O conteúdo da página também permanece visível mesmo se houver algum problema com JavaScript; as animações são apenas um extra.
+O Render acompanha a branch `upzen-render`. O comando `node edicao/publicar.cjs` copia os arquivos do site para `dist/` e usa o endereço público do Render na imagem de compartilhamento. Essa etapa usa apenas a biblioteca padrão do Node.js.
+
+Os pedidos nos modelos são simulações. O formulário de orçamento abre a conversa no WhatsApp para revisão antes do envio.

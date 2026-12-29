@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#510e73"><meta name="description" content="Açaí na tigela, no copo ou batido com frutas. Experimente montar a sua tigela na Ybá Açaí, modelo interativo da Upzen.">
+<title>Ybá Açaí — Monte sua tigela</title>
+<link rel="icon" href="assets/fruto.svg"><link rel="stylesheet" href="yba.css"><script defer src="yba.js"></script>
+</head><body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<g id="marca"><g fill="currentColor" fill-rule="evenodd"><path d="M44 33C46 43 42 58 38 67C34 77 25 91 9 90C-3 88-10 70-5 64C3 54 13 78 23 73C26 72 29 68 29 64C21 68 12 64 5 56C-8 41-7 28 3 26C10 24 18 26 18 31C18 35 13 46 19 51C23 56 27 54 27 49C26 42 23 35 26 31C29 26 41 28 44 33Z"/><path d="M48 24C47 15 54 13 61 14C76 15 66 28 65 39C78 24 94 37 90 57C88 71 76 91 59 84C49 91 36 84 39 75C43 64 53 43 48 24ZM61 62C56 76 68 77 71 58C73 45 64 49 61 62Z"/><path d="M95 44C93 34 123 24 130 31C137 36 124 55 134 61C139 67 128 81 119 84C114 86 109 86 108 80C98 90 82 86 86 72C92 52 116 53 116 43C116 39 111 42 108 46C103 53 95 52 95 44ZM104 68C101 77 112 73 113 60C111 60 106 63 104 68ZM107 26C101 24 121 8 124 7C130 3 137 9 128 16C123 20 110 26 107 26Z"/></g></g>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 7h16l1.3 14H2.7L4 7Zm4 2V6a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+<symbol id="i-add" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><path d="M17 10A7 7 0 1 1 3 10a7 7 0 0 1 14 0Zm4 11-6-6"/></symbol>
+<symbol id="i-toggle" viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></symbol>
+<symbol id="i-ok" viewBox="0 0 24 24"><path d="M3 13l6 6L21 5"/></symbol>
+<symbol id="i-magic" viewBox="0 0 24 24"><path d="M3 17 15 5l4 4L7 21zm9-9 4 4M5 3v4m-2-2h4m12 10v6m-3-3h6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path d="M8 8h13v13H8zM3 15V3h12"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></symbol>
+</defs></svg>
+<header><div class="wrap bar">
+<a class="brand" aria-label="Ybá Açaí, início" href="#inicio"><svg aria-hidden="true" viewBox="-11 0 156 96"><use href="#marca"/></svg></a>
+<nav id="links" aria-label="Seções"><a href="#montar">Monte o seu</a><a href="#cardapio">Cardápio</a><a href="#loja">A Ybá</a></nav>
+<button type="button" id="bag" aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg> Sacola <span id="count">0</span></button>
+<button id="toggle" aria-label="Abrir menu" aria-controls="links" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-toggle"/></svg></button>
+</div></header>
+<main>
+<section id="inicio">
+<div class="grain"></div>
+<div class="leaves" aria-hidden="true"><img class="palma" src="assets/palma.webp" alt=""><img class="costela" src="assets/costela.webp" alt=""></div>
+<div class="wrap hero">
+<div class="pitch">
+<h1><span>Açaí até</span> <span>a borda!<svg aria-hidden="true" viewBox="0 0 325 28"><path d="M7 23Q179-13 317 20Q217 9 84 24"/></svg></span></h1>
+<p>Monte sua tigela com três acompanhamentos inclusos ou escolha uma das nossas receitas.</p>
+<div class="cta"><a class="start btn" href="#montar">Montar meu açaí <svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></a><a class="line" href="#cardapio">Ver cardápio</a></div>
+</div>
+<div class="art">
+<div class="scene">
+<div class="orbit" aria-hidden="true">
+<img class="fly f0" src="assets/banana.webp" alt=""><img class="fly f1" src="assets/hortela.webp" alt="">
+<img class="fly f2" src="assets/acais.webp" alt=""><img class="fly f3" src="assets/morango.webp" alt="">
+<svg class="rays" viewBox="0 0 110 100"><path d="M8 50Q8 33 18 6Q29-8 31 11L15 48ZM30 59Q53 20 72 21Q81 21 73 32L36 63ZM50 78Q86 57 98 67Q111 83 50 85Z"/></svg>
+</div>
+<button class="feature" aria-label="Pedir a Tigela Ybá" aria-haspopup="dialog"><img src="assets/ybazinha.webp" alt="Açaí com banana, morango, coco e granola" width="980" height="980" fetchpriority="high"></button>
+</div>
+<button id="special" aria-haspopup="dialog"><span>Tigela Ybá <b>R$ 24,90</b></span><i><svg class="ic" aria-hidden="true"><use href="#i-add"/></svg></i></button>
+</div>
+</div>
+<svg class="wave" aria-hidden="true" viewBox="0 0 1440 86" preserveAspectRatio="none"><path fill="currentColor" d="M0 50C247 121 386-8 671 42S1060 101 1232 49C1325 20 1370-4 1440 4V86H0Z"/></svg>
+</section>
+<section id="montar" aria-labelledby="montar-title"><div class="wrap builder">
+<div class="invite">
+<h2 id="montar-title">A tigela é sua!</h2><p>Escolha até cinco acompanhamentos. Os três primeiros são por nossa conta.</p>
+</div>
+<div class="illustration">
+<div class="splat" aria-hidden="true"><svg viewBox="0 0 540 535"><path fill="#e1ccf4" d="M146 49C188-10 260 16 293 42C359-19 424 31 426 95C503 82 545 163 496 213C565 272 517 348 475 357C499 451 421 495 365 460C340 555 252 552 204 487C126 537 54 467 81 401C-17 390-7 288 34 265C-19 196 14 112 94 122C67 70 115 33 146 49Z"/></svg></div>
+<div id="bowl"><img class="base" src="assets/tigela.webp" alt="Tigela de açaí"><div id="tops"></div></div>
+<button id="sorte"><svg class="ic" aria-hidden="true"><use href="#i-magic"/></svg> Me surpreenda</button>
+</div>
+<div class="compose">
+<fieldset><legend>Tamanho</legend><div id="sizes"></div></fieldset>
+<fieldset><legend>Acompanhamentos <span id="selected"></span></legend>
+<div id="options"></div>
+</fieldset>
+<div class="tip"><span role="status" id="status"></span><button class="line" id="reset">Limpar</button></div>
+<button class="btn violet" id="revisar" aria-haspopup="dialog">Revisar tigela <b></b><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button>
+</div></div>
+</section>
+<section id="cardapio" aria-labelledby="menu-title">
+<div class="wrap">
+<div class="menu-heading"><h2 id="menu-title">Cardápio</h2><label class="search"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><input type="search" maxlength="60" placeholder="Buscar por ingrediente" aria-label="Buscar no cardápio"></label></div>
+<div class="filters" role="group" aria-label="Categoria"><button aria-pressed="true">Tudo</button><button aria-pressed="false">Tigelas</button><button aria-pressed="false">Copos</button><button aria-pressed="false">Bebidas</button></div>
+<div id="list"></div><p id="matches" role="status" class="sr"></p>
+</div>
+</section>
+<section id="loja" aria-labelledby="loja-title">
+<svg class="wave" aria-hidden="true" viewBox="0 0 1440 86" preserveAspectRatio="none"><path fill="currentColor" d="M0 50C247 121 386-8 671 42S1060 101 1232 49C1325 20 1370-4 1440 4V86H0Z"/></svg>
+<div class="wrap shop">
+<div><h2 id="loja-title">Vem de Ybá!</h2>
+<p>Pra comer aqui ou levar pra casa. O açaí chega geladinho e a granola vai à parte se você pedir.</p>
+<a class="btn" href="#cardapio">Escolher meu açaí <svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></a></div>
+<div class="hours"><h3><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg> Horários</h3><p>Segunda a sexta, das 12h às 22h<br>Sábado e domingo, das 11h às 23h</p>
+<h3><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg> Balcão e retirada</h3><p>Rua das Mangueiras, 162 · Setor Sul<br>Goiânia, GO <small>Endereço ilustrativo</small></p></div>
+</div></section>
+</main>
+<footer><div class="wrap bar"><a class="brand" aria-label="Ybá Açaí, início" href="#inicio"><svg aria-hidden="true" viewBox="-11 0 156 96"><use href="#marca"/></svg></a><p>Loja de demonstração. Os pedidos ficam no navegador.</p><strong>Feito por UPZEN</strong></div></footer>
+<dialog aria-labelledby="title">
+<div class="tools"><button aria-label="Voltar" class="circle" id="back"><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button><b>Ybá Açaí</b><button aria-label="Fechar" class="circle" id="close"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+<div id="panel"></div></dialog>
+</body></html>

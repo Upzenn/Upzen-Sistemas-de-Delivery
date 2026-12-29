@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff4d9">
+<title>À Mesa — Almoço, delivery e reservas</title>
+<meta name="description" content="Conheça o À Mesa, escolha seu almoço, monte um prato e simule a reserva de uma mesa. Modelo de restaurante da Upzen.">
+<link rel="icon" href="assets/sol.svg"><link rel="stylesheet" href="casa.css"><script defer src="casa.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7Zm4 2V6a4 4 0 1 1 8 0v3"/></symbol><symbol id="next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol><symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol><symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol><symbol id="less" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol><symbol id="find" viewBox="0 0 24 24"><path d="M20 20l-5-5M17 10a7 7 0 1 0-14 0 7 7 0 1 0 14 0"/></symbol><symbol id="time" viewBox="0 0 24 24"><path d="M12 6v6l4 2M22 12a10 10 0 1 0-20 0 10 10 0 0 0 20 0"/></symbol><symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 16h18"/></symbol><symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol><symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0ZM15 10a3 3 0 1 0-6 0 3 3 0 0 0 6 0"/></symbol><symbol id="copy" viewBox="0 0 24 24"><path d="M8 8h13v13H8zM3 15V3h12"/></symbol><symbol id="leaf" viewBox="0 0 24 24"><path d="M3 21l13-13M7 17C0 7 14 5 21 3c-2 6-1 20-14 14Z"/></symbol>
+</defs></svg>
+<header><div class="wrap line">
+<a class="logo" href="#inicio" aria-label="À Mesa, início"><svg aria-hidden="true" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.1"><path transform="rotate(0 24 24)" d="M24 3v7"/><path transform="rotate(21.176470588235293 24 24)" d="M24 3v6"/><path transform="rotate(42.35294117647059 24 24)" d="M24 3v7"/><path transform="rotate(63.529411764705884 24 24)" d="M24 3v6"/><path transform="rotate(84.70588235294117 24 24)" d="M24 3v7"/><path transform="rotate(105.88235294117646 24 24)" d="M24 3v6"/><path transform="rotate(127.05882352941177 24 24)" d="M24 3v7"/><path transform="rotate(148.23529411764707 24 24)" d="M24 3v6"/><path transform="rotate(169.41176470588235 24 24)" d="M24 3v7"/><path transform="rotate(190.58823529411765 24 24)" d="M24 3v6"/><path transform="rotate(211.76470588235293 24 24)" d="M24 3v7"/><path transform="rotate(232.94117647058823 24 24)" d="M24 3v6"/><path transform="rotate(254.11764705882354 24 24)" d="M24 3v7"/><path transform="rotate(275.29411764705884 24 24)" d="M24 3v6"/><path transform="rotate(296.47058823529414 24 24)" d="M24 3v7"/><path transform="rotate(317.6470588235294 24 24)" d="M24 3v6"/><path transform="rotate(338.8235294117647 24 24)" d="M24 3v7"/></g><circle fill="currentColor" cx="24" cy="24" r="9"/></svg>à mesa</a>
+<nav id="nav" aria-label="Navegação"><a href="#cardapio">Cardápio</a><a href="#montar">Monte seu prato</a><a href="#casa">A casa</a><button class="reserve">Reservas</button></nav>
+<button class="bag main" aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#bag"/></svg><span>Sacola</span><strong id="count">0</strong></button>
+<button class="toggle" aria-label="Abrir navegação" aria-controls="nav" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#menu"/></svg></button>
+</div></header>
+<main>
+<section id="inicio" aria-label="Pratos da casa">
+<div class="cloth" aria-hidden="true"></div>
+<div class="wrap opening">
+<div class="hero-text">
+<h1>O almoço<br><em>tá na mesa.</em></h1>
+<p>Comida brasileira feita na hora. Escolha um prato da casa ou monte o seu com dois acompanhamentos.</p>
+<div class="buttons">
+<a class="main" href="#cardapio">Ver cardápio <svg class="ic" aria-hidden="true"><use href="#down"/></svg></a>
+<a class="under" href="#montar">Montar meu prato</a>
+</div>
+</div>
+<div class="daily" role="group" aria-label="Destaques do cardápio">
+<div class="spin"><button class="featured" aria-haspopup="dialog" aria-label="Pedir peixe grelhado"><img alt="Peixe grelhado com ervas e legumes" src="assets/peixe.webp" width="627" height="627" fetchpriority="high"></button>
+<button class="stamp" aria-haspopup="dialog" style="clip-path:polygon(100% 50%, 94.4459753267812% 57.03955092681039%, 97.55282581475768% 65.45084971874736%, 90.09529358847655% 70.4295724882796%, 90.45084971874738% 79.38926261462366%, 81.81980515339464% 81.81980515339464%, 79.38926261462366% 90.45084971874738%, 70.4295724882796% 90.09529358847655%, 65.45084971874738% 97.55282581475768%, 57.03955092681039% 94.4459753267812%, 50% 100%, 42.96044907318962% 94.4459753267812%, 34.549150281252636% 97.55282581475768%, 29.5704275117204% 90.09529358847655%, 20.61073738537635% 90.45084971874738%, 18.180194846605364% 81.81980515339464%, 9.549150281252636% 79.38926261462366%, 9.904706411523449% 70.4295724882796%, 2.447174185242325% 65.45084971874738%, 5.554024673218805% 57.03955092681039%, 0% 50.00000000000001%, 5.554024673218798% 42.960449073189615%, 2.447174185242311% 34.54915028125266%, 9.904706411523442% 29.5704275117204%, 9.549150281252622% 20.61073738537635%, 18.180194846605353% 18.180194846605364%, 20.61073738537634% 9.549150281252636%, 29.57042751172039% 9.904706411523449%, 34.54915028125262% 2.447174185242325%, 42.9604490731896% 5.554024673218805%, 49.99999999999999% 0%, 57.03955092681038% 5.554024673218798%, 65.45084971874736% 2.447174185242318%, 70.4295724882796% 9.904706411523442%, 79.38926261462365% 9.549150281252622%, 81.81980515339463% 18.180194846605353%, 90.45084971874736% 20.610737385376332%, 90.09529358847655% 29.570427511720386%, 97.55282581475768% 34.54915028125262%, 94.4459753267812% 42.9604490731896%)"><span class="sr">Pedir destaque</span><span>da casa</span><b>R$ 48,90</b><i><svg class="ic" aria-hidden="true"><use href="#plus"/></svg></i></button>
+</div>
+<div class="dish-changer"><button class="circle prev" aria-label="Destaque anterior"><svg class="ic" aria-hidden="true"><use href="#next"/></svg></button>
+<button class="dish-name" aria-live="polite">Peixe grelhado</button><button class="circle next" aria-label="Próximo destaque"><svg class="ic" aria-hidden="true"><use href="#next"/></svg></button></div>
+</div>
+</div>
+</section>
+<section id="cardapio" class="wrap menu">
+<div class="menu-top"><h2>Nosso cardápio</h2>
+<label class="search"><svg class="ic" aria-hidden="true"><use href="#find"/></svg><input type="search" aria-label="Buscar no cardápio" placeholder="Buscar no cardápio" maxlength="70"></label></div>
+<div class="filters" role="group" aria-label="Filtrar cardápio">
+<button data-filter="0" aria-pressed="true">Todos</button><button data-filter="1" aria-pressed="false">Principais</button><button data-filter="2" aria-pressed="false">Para dividir</button><button data-filter="3" aria-pressed="false">Sobremesas</button><button data-filter="4" aria-pressed="false">Bebidas</button>
+<button id="veggie" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#leaf"/></svg> Vegetarianos</button>
+</div>
+<div id="dishes"></div><span id="results" class="sr" role="status"></span>
+</section>
+<section id="montar">
+<div class="wrap tailor">
+<div class="board">
+<h2>Monte <em>seu prato.</em></h2>
+<p>Escolha o principal e dois acompanhamentos. O preço já inclui os dois.</p>
+<div class="plate"><img class="empty" src="assets/prato.webp" alt="" width="627" height="627"><div class="ingredients"></div></div>
+<fieldset><legend>O principal</legend><div class="mains choices"></div></fieldset>
+<fieldset><legend>Acompanhamentos <small id="qty"></small></legend><div class="sides choices"></div></fieldset>
+<p id="builder-info" role="status"></p>
+<button class="assemble main">Personalizar e adicionar <b></b><svg class="ic" aria-hidden="true"><use href="#next"/></svg></button>
+</div>
+</div></section>
+<section id="casa" class="wrap house">
+<div>
+<h2>Puxe <em>uma cadeira.</em></h2>
+<p>Aqui o almoço começa cedo, com o caldo do risoto no fogo e as ervas na tábua. Pra quem prefere ficar, a gente guarda uma mesa. Pra quem tá de passagem, embala tudo pra viagem.</p>
+<button class="reserve main">Reservar mesa <svg class="ic" aria-hidden="true"><use href="#next"/></svg></button>
+</div>
+<div class="hours">
+<h3><svg class="ic" aria-hidden="true"><use href="#time"/></svg>Almoço</h3><p>Terça a sexta, das 11h às 15h<br>Sábado e domingo, das 11h às 16h<br>Fechado às segundas</p>
+<h3><svg class="ic" aria-hidden="true"><use href="#pin"/></svg>Salão e retirada</h3><p>Rua das Jabuticabeiras, 28 · Vila Jardim<br>Goiânia, GO <small>Endereço ilustrativo</small></p>
+</div>
+</section>
+</main>
+<footer><div class="wrap line"><a class="logo" href="#inicio" aria-label="À Mesa, início"><svg aria-hidden="true" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.1"><path transform="rotate(0 24 24)" d="M24 3v7"/><path transform="rotate(21.176470588235293 24 24)" d="M24 3v6"/><path transform="rotate(42.35294117647059 24 24)" d="M24 3v7"/><path transform="rotate(63.529411764705884 24 24)" d="M24 3v6"/><path transform="rotate(84.70588235294117 24 24)" d="M24 3v7"/><path transform="rotate(105.88235294117646 24 24)" d="M24 3v6"/><path transform="rotate(127.05882352941177 24 24)" d="M24 3v7"/><path transform="rotate(148.23529411764707 24 24)" d="M24 3v6"/><path transform="rotate(169.41176470588235 24 24)" d="M24 3v7"/><path transform="rotate(190.58823529411765 24 24)" d="M24 3v6"/><path transform="rotate(211.76470588235293 24 24)" d="M24 3v7"/><path transform="rotate(232.94117647058823 24 24)" d="M24 3v6"/><path transform="rotate(254.11764705882354 24 24)" d="M24 3v7"/><path transform="rotate(275.29411764705884 24 24)" d="M24 3v6"/><path transform="rotate(296.47058823529414 24 24)" d="M24 3v7"/><path transform="rotate(317.6470588235294 24 24)" d="M24 3v6"/><path transform="rotate(338.8235294117647 24 24)" d="M24 3v7"/></g><circle fill="currentColor" cx="24" cy="24" r="9"/></svg>à mesa</a><p>Restaurante de demonstração. Pedidos e reservas ficam neste navegador.</p><span>Feito por <b>UPZEN</b></span></div></footer>
+<dialog aria-labelledby="title">
+<div class="top"><button class="back circle" aria-label="Voltar"><svg class="ic" aria-hidden="true"><use href="#next"/></svg></button><b id="label">À Mesa</b><button class="close circle" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#x"/></svg></button></div>
+<div id="panel"></div>
+</dialog>
+</body></html>

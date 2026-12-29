@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#100f0e">
+  <meta name="description" content="Conheça o cardápio japonês da Nami e monte seu combinado de sushi com até 16 peças. Experiência de demonstração da UPZEN.">
+  <title>Nami | Cozinha japonesa em Goiânia</title>
+  <link rel="icon" href="assets/marca.svg">
+  <link rel="preload" as="image" href="assets/capa.webp">
+  <link rel="stylesheet" href="nami.css">
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7Zm4 3V6a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="go" viewBox="0 0 24 24"><path d="M3 12h18M14 5l7 7-7 7"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="M21 12H3m7 7-7-7 7-7"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22S4 14 4 10a8 8 0 1 1 16 0c0 4-8 12-8 12Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="7" y="7" width="14" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+    <symbol id="bento" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M11 4v16m0-8h11"/></symbol>
+  </svg>
+  <a class="skip" href="#cardapio">Pular para o cardápio</a>
+  <header class="header">
+    <div class="wrap top">
+      <a class="logo" href="#inicio" aria-label="Nami, início"><img src="assets/marca.svg" alt="" width="48" height="48">nami</a>
+      <button id="menu" aria-label="Abrir navegação" aria-controls="links" aria-expanded="false"><span></span><span></span></button>
+      <nav id="links" aria-label="Seções">
+        <a href="#cardapio">Cardápio</a><a href="#combinado">Monte seu combinado</a><a href="#casa">A casa</a>
+      </nav>
+      <button type="button" class="bag-link" data-bag aria-haspopup="dialog"><svg class="i" aria-hidden="true"><use href="#bag"/></svg>Sacola <span id="count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="inicio" aria-label="Nami">
+      <div class="scene"><div class="sushi"><img src="assets/capa.webp" width="1672" height="941" alt="Niguiri de salmão com ovas e cebolinha entre dois hashis." fetchpriority="high"></div></div>
+      <div class="wrap hero-inner">
+        <div class="identity">
+          <h1>Nami<svg class="seal" viewBox="0 0 60 64" aria-hidden="true">
+            <path d="M4 4Q21 1 55 5L56 58 4 60Q3 31 4 4Z" fill="none" stroke="currentColor" stroke-width="3"/>
+            <g fill="none" stroke-width="3.7" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m13 15 5 4m-7 7 5 4m-3 16q3-3 7-12M37 12l-1 17m-9-9c.5 15-1 22-5 27m5-25 20-3-3 6M27 31l16-2q-5 16-15 20m4-16q5 11 16 15"/>
+            </g>
+          </svg></h1>
+          <p>Cozinha japonesa em Goiânia. Escolha um prato da casa ou monte seu combinado peça por peça.</p>
+          <div class="actions">
+            <a class="primary" href="#cardapio">Ver cardápio <svg class="i" aria-hidden="true"><use href="#down"/></svg></a>
+            <a href="#combinado" class="box-link"><svg class="i" aria-hidden="true"><use href="#bento"/></svg>Montar combinado</a>
+          </div>
+        </div>
+        <div class="baseline">
+          <a class="hours" href="#casa"><svg class="i" aria-hidden="true"><use href="#clock"/></svg>Terça a domingo<span>18h às 23h</span></a>
+          <button class="feature" data-item="6" aria-haspopup="dialog"><span>Niguiri de salmão<small>2 peças &nbsp;·&nbsp; R$ 19,90</small></span><span class="add"><svg class="i" aria-hidden="true"><use href="#plus"/></svg></span></button>
+        </div>
+      </div>
+    </section>
+    <section class="catalog wrap" id="cardapio" aria-labelledby="menu-title">
+      <div class="catalog-top">
+        <h2 id="menu-title">Cardápio</h2>
+        <label class="search"><svg class="i" aria-hidden="true"><use href="#search"/></svg><input type="search" placeholder="Buscar no cardápio" aria-label="Buscar no cardápio" maxlength="80"></label>
+      </div>
+      <div id="categories" role="group" aria-label="Filtrar categoria"></div>
+      <span class="sr" role="status" id="results"></span>
+      <div id="dishes"></div>
+      <p class="demo">Modelo de demonstração da UPZEN. Preços ilustrativos. Nenhum pedido será enviado.</p>
+    </section>
+    <section class="builder" id="combinado" aria-labelledby="box-title">
+      <div class="wrap">
+        <div class="builder-title">
+          <h2 id="box-title">Monte seu<br>combinado</h2>
+          <p>Comece com a sugestão da casa ou escolha cada peça. O preço é a soma do que vai na caixa.</p>
+        </div>
+        <div class="worktable">
+          <div class="left-tray">
+            <div class="row">
+              <div id="capacity" role="group" aria-label="Tamanho da caixa">
+                <button type="button" data-size="8" aria-pressed="false">8 peças</button>
+                <button type="button" data-size="12" aria-pressed="true">12 peças</button>
+                <button type="button" data-size="16" aria-pressed="false">16 peças</button>
+              </div>
+              <button type="button" class="line-link" id="clear">Limpar</button>
+            </div>
+            <div class="bento" id="tray"></div>
+            <div class="row">
+              <span id="fill" role="status"></span>
+              <button type="button" id="suggest" class="line-link">Sugestão da casa</button>
+            </div>
+          </div>
+          <div class="right-tray">
+            <div id="pieces"></div>
+            <button class="primary" id="confirm-box" type="button" aria-haspopup="dialog"><span>Revisar combinado</span><span id="box-sum"></span></button>
+            <p class="box-hint" id="box-hint" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="house wrap" id="casa" aria-labelledby="house-title">
+      <div class="room"><img loading="lazy" width="354" height="263" src="assets/casa.webp" alt="Balcão de madeira da Nami com lanternas vermelhas."></div>
+      <div>
+        <h2 id="house-title">A casa</h2>
+        <p>Nami significa onda. Do balcão à sua mesa, a cozinha segue o ritmo de cada pedido. O salmão é cortado na hora e o hot roll só vai pro óleo quando a caixa está quase pronta.</p>
+        <div class="info"><svg class="i" aria-hidden="true"><use href="#clock"/></svg><div>Terça a domingo, das 18h às 23h<small>Entrega e retirada no balcão</small></div></div>
+        <div class="info"><svg class="i" aria-hidden="true"><use href="#pin"/></svg><div>Rua das Ondas, 52 · Goiânia, GO<small>Endereço e horários ilustrativos</small></div></div>
+        <a href="#cardapio" class="line-link">Voltar ao cardápio <svg class="i" aria-hidden="true"><use href="#go"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="#inicio" aria-label="Nami, início"><img width="48" height="48" src="assets/marca.svg" alt="">nami</a>
+      <small>Modelo de demonstração · Feito por <strong>UPZEN</strong></small>
+      <a href="#inicio">Voltar ao topo <svg class="i" aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="order" aria-labelledby="dialog-title">
+    <div id="sheet"></div>
+  </dialog>
+  <noscript>Ative o JavaScript para montar o seu pedido de demonstração.</noscript>
+  <script src="nami.js"></script>
+</body>
+</html>

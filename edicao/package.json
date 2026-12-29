@@ -1,0 +1,12 @@
+{
+  "name": "upzen-painel",
+  "private": true,
+  "scripts": {
+    "build": "esbuild device.js --bundle --minify --outfile=../assets/painel.js --legal-comments=inline",
+    "portatil": "node portatil.cjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.11",
+    "three": "^0.180.0"
+  }
+}

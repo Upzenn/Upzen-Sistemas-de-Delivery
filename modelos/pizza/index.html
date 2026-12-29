@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Véspera • Pizzaria artesanal</title>
+<meta name="description" content="Pizzas de longa fermentação, forno a lenha e os dois sabores que você escolher. Monte sua pizza ou descubra o cardápio da Véspera. Modelo de demonstração.">
+<meta name="theme-color" content="#fff3d9">
+<link rel="icon" href="assets/chef.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="menu.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1.3 14H2.7L4 7Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="split" viewBox="0 0 24 24"><path d="M10 2.5a9.5 9.5 0 0 0 0 19ZM14 2.5a9.5 9.5 0 0 1 0 19Z"/><path d="M6 10h.3M17 7h.3M17 14h.3M6 15h.3" stroke-width="2.6"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16m-8-8v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="cycle" viewBox="0 0 24 24"><path d="M4 11a8 8 0 0 1 14-4l2 3m0-6v6h-6M20 14A8 8 0 0 1 6 18l-2-3m0 6v-6h6"/></symbol>
+<symbol id="bin" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15m-8-5 .2 7M14 11l-.2 7"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="M11 1h2v8l6-6 2 2-6 6h8v2h-8l6 6-2 2-6-6v8h-2v-8l-6 6-2-2 6-6H1v-2h8L3 5l2-2 6 6Z" fill="currentColor" stroke="none"/></symbol>
+</defs></svg>
+<a class="skip" href="#cardapio">Ir para o cardápio</a>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#inicio" aria-label="Véspera, início"><img src="assets/chef.svg" alt="" width="108" height="108">Véspera</a>
+    <button class="toggle" aria-controls="nav" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+    <nav id="nav" aria-label="Principal"><a href="#cardapio">Cardápio</a><button data-half>Meia a meia</button><a href="#casa">A casa</a></nav>
+    <button class="bag" data-cart><svg class="ic" aria-hidden="true"><use href="#bag"/></svg><span>Minha sacola</span><b data-count>0</b></button>
+  </div>
+</header>
+<main id="inicio">
+  <section class="hero wrap" aria-label="Monte uma pizza com dois sabores">
+    <div class="copy">
+      <h1><span><i>Uma pizza,</i></span> <span><i>dois sabores.</i></span></h1>
+      <p>Um lado pra cada vontade. Escolha suas duas metades e a gente leva ao forno a lenha.</p>
+      <div class="actions"><button class="btn" data-half><svg class="ic" aria-hidden="true"><use href="#split"/></svg>Montar minha pizza</button><a class="more" href="#cardapio">Ver cardápio<svg class="ic down" aria-hidden="true"><use href="#right"/></svg></a></div>
+    </div>
+    <div class="showcase">
+      <div class="spin">
+        <div class="pie" aria-hidden="true"><span class="piece"><img src="assets/margherita.webp" alt="" fetchpriority="high"></span><span class="piece"><img src="assets/calabresa.webp" alt="" fetchpriority="high"></span></div>
+        <div class="dial" role="group" aria-label="Gire os sabores">
+          <button class="hit" data-cycle="0" aria-label="Trocar sabor da metade esquerda"></button>
+          <button class="hit" data-cycle="1" aria-label="Trocar sabor da metade direita"></button>
+        </div>
+        <svg class="traces" viewBox="0 0 100 90" aria-hidden="true"><path d="M88 32C83 23 74 14 62 4M72 46C57 41 28 32 10 35M75 66C56 64 35 73 26 83"/></svg>
+        <div class="stamp" role="img" aria-label="48 horas de fermentação natural">
+          <svg viewBox="0 0 150 150" aria-hidden="true">
+            <path id="ring" d="M75 130a55 55 0 1 1 .01 0" fill="none"/>
+            <text><textPath href="#ring" textLength="342" startOffset="1">• FERMENTAÇÃO NATURAL • VÉSPERA </textPath></text>
+          </svg>
+          <strong>48h</strong>
+        </div>
+      </div>
+      <div class="selectors" aria-live="polite">
+        <button data-cycle="0" aria-label="Trocar Margherita"><svg class="ic" aria-hidden="true"><use href="#cycle"/></svg><span>Margherita</span></button>
+        <button data-cycle="1" aria-label="Trocar Calabresa"><svg class="ic" aria-hidden="true"><use href="#cycle"/></svg><span>Calabresa</span></button>
+      </div>
+    </div>
+  </section>
+  <div class="checker" aria-hidden="true"></div>
+  <section id="cardapio" class="catalog wrap">
+    <div class="start"><h2>Cardápio</h2><button class="make" data-half><svg class="ic" aria-hidden="true"><use href="#split"/></svg>Montar meia a meia</button></div>
+    <div id="filters" role="group" aria-label="Categorias"></div>
+    <div id="items"></div>
+  </section>
+  <section class="about" id="casa">
+    <div class="wrap story">
+      <div class="drawing" aria-hidden="true">
+        <svg viewBox="0 0 420 330" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M104 114l3-75h51l6 55M99 38h67V20H99zM26 254C19 24 391 15 393 254Z" fill="var(--paper)"/>
+          <path d="M59 247c0-170 299-190 299 0m-281-78-28-17m78-20-18-30m69 15-6-33m62 31 6-35m47 50 18-30m35 72 29-21M31 207l28 8m329-8-31 7"/>
+          <path d="M77 253C83 95 344 99 342 253Z" fill="currentColor"/>
+          <g stroke="var(--paper)" stroke-width="4"><path d="M137 236c-32-22-15-47 1-59-3 35 20 25 18-14 6 21 40 41 7 69m98-7c-28-16-9-38 0-49-3 22 17 21 18-9 3 23 35 40 4 61"/><path d="M170 190q12-8 16-20m58 24q-11-4-11-21"/></g>
+          <rect x="17" y="253" width="384" height="23" rx="5" fill="var(--paper)"/>
+          <path d="M48 276v30M369 276v30m-331 0h340"/>
+          <g class="peel" stroke="var(--red)">
+            <path d="m212 248-175 63q-3 4 5 12l179-64" fill="var(--paper)"/>
+            <ellipse cx="211" cy="244" rx="88" ry="20" fill="var(--paper)"/>
+            <ellipse cx="212" cy="231" rx="77" ry="20" fill="var(--paper)" stroke-width="4"/>
+            <ellipse cx="212" cy="228" rx="63" ry="13" stroke-width="3"/>
+            <path d="m186 223 11 6m-17 3 16-6m39-5-11 10m7-4 10 5m-30-5 2 5" stroke-width="3"/>
+          </g>
+          <path d="M53 96 38 76m28 10-5-25M313 55l10-26m5 34 29-24m-23 37 28-6"/>
+        </svg>
+      </div>
+      <div>
+        <h2>Começa na<br>véspera.</h2>
+        <p>Farinha, água, sal e tempo. A massa descansa por 48 horas antes de ganhar forma nas mãos do pizzaiolo. O calor da lenha faz o resto, da borda cheia de bolhas ao queijo borbulhando.</p>
+        <p class="info"><svg class="ic" aria-hidden="true"><use href="#clock"/></svg>Terça a domingo, das 18h às 23h</p>
+        <p class="info"><svg class="ic" aria-hidden="true"><use href="#pin"/></svg>Rua do Forno, 48 · Vila Mariana, São Paulo</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><strong>Feito por UPZEN</strong><span>Site de demonstração · Loja e endereço fictícios</span><a href="#inicio">Voltar ao topo <svg class="ic up" aria-hidden="true"><use href="#right"/></svg></a></div></footer>
+<dialog id="modal" aria-labelledby="title"></dialog>
+<noscript>Ative o JavaScript para experimentar o cardápio e montar sua pizza.</noscript>
+</body></html>

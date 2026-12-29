@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#badbf7">
+  <title>Bruma Café · Cafés especiais e padaria</title>
+  <meta name="description" content="Conheça a Bruma Café, veja o cardápio e monte sua bebida. Cafeteria ilustrativa da UPZEN.">
+  <link rel="icon" href="assets/nuvem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="cafe.js"></script>
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="cloud" viewBox="0 0 64 36"><path d="M16 32C-2 32 1 12 17 14C22-3 45 0 47 16C62 14 66 32 50 32Z" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" fill="none"/></symbol>
+      <symbol id="cup" viewBox="0 0 64 64">
+        <g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 24c0 19 5 29 22 29s22-11 22-29ZM51 28c14-6 14 14-2 13M12 58h36M28 17c8-6-3-9 3-14M15 18c7-4-2-6 3-10M40 18c7-4-2-6 3-10"/>
+          <path d="M21 33v2m17-2v2m-13 4q4 6 9 0"/>
+        </g>
+      </symbol>
+      <symbol id="cart" viewBox="0 0 24 24"><path d="M4.3 7h15.4L21 19q0 2-2 2H5q-2 0-2-2ZM8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+      <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+      <symbol id="spark" viewBox="0 0 40 52"><path d="M20 0Q18 24 0 26Q18 28 20 52Q22 28 40 26Q22 24 20 0" fill="currentColor"/></symbol>
+      <symbol id="lines" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+      <symbol id="wave" viewBox="0 0 1440 86" preserveAspectRatio="none"><path fill="currentColor" d="M0 34 Q160 -3 334 30 T714 40 Q938 0 1080 26 T1440 19V86H0Z"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#cardapio">Pular para o cardápio</a>
+  <header>
+    <div class="wrap head">
+      <a class="logo" aria-label="Bruma Café, início" href="#inicio"><svg aria-hidden="true"><use href="#cloud"/></svg>bruma</a>
+      <nav id="navigation" aria-label="Principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#montar">Monte sua bebida</a>
+        <a href="#casa">A casa</a>
+      </nav>
+      <button class="btn bag" id="bag" aria-haspopup="dialog"><svg class="icon"><use href="#cart"/></svg>Sacola <b id="count">0</b></button>
+      <button id="menu" class="circle" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg class="icon"><use href="#lines"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section id="inicio" class="sky">
+      <div class="wrap stage">
+        <div class="pitch">
+          <div class="kicker"><span></span>Cafés especiais &amp; padaria</div>
+          <h1><span>Café nas</span><span>nuvens.</span></h1>
+          <p>Do primeiro espresso ao último gole gelado, uma pausa gostosa no seu dia.</p>
+          <div class="actions">
+            <a class="btn" href="#cardapio">Ver cardápio <svg class="icon down"><use href="#arrow"/></svg></a>
+            <a href="#montar" class="link">Monte sua bebida</a>
+          </div>
+        </div>
+        <div class="scene">
+          <div class="decor" aria-hidden="true">
+            <svg class="wisp one"><use href="#cloud"/></svg><svg class="wisp two"><use href="#cloud"/></svg>
+            <svg class="star s1"><use href="#spark"/></svg><svg class="star s2"><use href="#spark"/></svg><svg class="star s3"><use href="#spark"/></svg><svg class="star s4"><use href="#spark"/></svg>
+          </div>
+          <div class="shadow"></div>
+          <div class="float"><div class="latte"><img src="assets/latte.webp" fetchpriority="high" alt="Iced latte da Bruma com gelo e espresso se misturando ao leite" width="880" height="1100"></div></div>
+          <svg class="seal" aria-hidden="true" viewBox="0 0 140 140">
+            <circle cx="70" cy="70" r="65" fill="var(--milk)"/>
+            <circle cx="70" cy="70" r="58" fill="none" stroke="currentColor"/>
+            <g class="spin">
+              <path id="typepath" d="M70 70m-45 0a45 45 0 1 1 90 0a45 45 0 1 1 -90 0" fill="none"/>
+              <text><textPath href="#typepath" textLength="282">BRUMA CAFÉ ✦ BRUMA CAFÉ ✦ </textPath></text>
+            </g>
+            <use href="#cup" x="40" y="37" width="56" height="59"/>
+          </svg>
+          <button class="feature" data-product="4" aria-haspopup="dialog">
+            <svg class="scribble" viewBox="0 0 112 72" aria-hidden="true"><path d="M105 68C103 33 95 6 69 12C48 16 51 41 65 38C83 34 53 11 7 14M25 5 7 14 22 25"/></svg>
+            <span>Iced Latte<small>R$ 18,90</small></span><span class="circle"><svg class="icon"><use href="#plus"/></svg></span>
+          </button>
+        </div>
+      </div>
+      <svg class="wave" aria-hidden="true"><use href="#wave"/></svg>
+    </section>
+    <section class="wrap catalog" id="cardapio" aria-labelledby="menu-title">
+      <div class="bar">
+        <h2 id="menu-title">Cardápio<span>.</span></h2>
+        <div class="filters" role="group" aria-label="Filtrar cardápio">
+          <button aria-pressed="true">Tudo</button>
+          <button aria-pressed="false">Quentes</button>
+          <button aria-pressed="false">Gelados</button>
+          <button aria-pressed="false">Padaria</button>
+        </div>
+      </div>
+      <div class="grid" id="items"></div>
+    </section>
+    <section id="montar" class="lab" aria-labelledby="recipe-title">
+      <svg class="wave top" aria-hidden="true"><use href="#wave"/></svg>
+      <div class="wrap recipe">
+        <div class="visual">
+          <h2 id="recipe-title" tabindex="-1">Monte sua<br> bebida<span>.</span></h2>
+          <svg viewBox="0 0 400 390" class="glass" role="img" aria-label="Ilustração da bebida, atualizada a cada escolha">
+            <defs>
+              <clipPath id="tumbler"><path d="M115 110H285L265 340Q264 350 252 350H148Q136 350 135 340Z"/></clipPath>
+              <linearGradient id="gloss"><stop stop-color="#fff" stop-opacity=".15"/><stop offset=".17" stop-color="#fff" stop-opacity=".38"/><stop offset=".25" stop-color="#fff" stop-opacity=".04"/><stop offset=".75" stop-color="#fff" stop-opacity="0"/><stop offset=".91" stop-color="#401205" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity=".2"/></linearGradient>
+              <g id="cube"><rect x="-19" y="-19" width="38" height="38" rx="8" fill="#fff7e4" fill-opacity=".32" stroke="#fff4da" stroke-width="2"/><path d="M-12 1V-8Q-12-12-8-12H2" fill="none" stroke="#fff7e4" stroke-width="3" stroke-linecap="round"/></g>
+            </defs>
+            <ellipse cx="200" cy="361" rx="109" ry="11" fill="#1b0903" opacity=".57"/>
+            <g class="special">
+              <g class="steam" stroke="var(--milk)" stroke-width="4" stroke-linecap="round" fill="none"><path d="M172 86q14-16 0-32t0-30M202 74q16-16 0-32t0-30M232 86q14-16 0-32t0-30"/></g>
+              <path fill="#fff" fill-opacity=".22" stroke="#fff8e3" stroke-width="3" d="M108 103H292L271 345Q270 360 254 360H146Q130 360 129 345Z"/>
+              <g clip-path="url(#tumbler)">
+                <path class="milk" fill="#fff2cd" d="M100 109h200v250H100z"/>
+                <path class="brew" d="M100 110h200v128q-30-33-51 18t-41-5q-17-65-36-27t-34-6q-7-27-38-9Z"/>
+                <path class="body" d="M100 110H300v68q-25-11-53 11t-46 2q-25-25-46-10t-55 3Z"/>
+                <g class="ice"><use href="#cube" transform="translate(143 134) rotate(-13)"/><use href="#cube" transform="translate(188 165) rotate(26)"/><use href="#cube" transform="translate(238 140) rotate(-21)"/><use href="#cube" transform="translate(265 183) rotate(22)"/></g>
+                <path class="syrup" d="M115 310Q159 343 194 323T283 316V351H116Z"/>
+                <rect x="109" y="105" width="182" height="252" fill="url(#gloss)"/>
+              </g>
+              <g class="foam">
+                <path d="M118 101q-5-18 22-22-6-14 26-20-3-10 17-15 23-6 19-19 37 14 26 32 28 1 26 19 32 5 28 25Z" fill="#fff6e4"/>
+                <path d="M132 94q23-7 100-20M160 75l56-14" stroke="#e9d9c2" fill="none" stroke-width="5" stroke-linecap="round"/>
+              </g>
+              <g class="spice" fill="#ba692f"><circle cx="147" cy="98" r="4"/><circle cx="169" cy="92" r="3"/><circle cx="187" cy="96" r="4"/><circle cx="198" cy="90" r="3"/><circle cx="210" cy="96" r="4"/><circle cx="237" cy="94" r="3"/><circle cx="255" cy="99" r="4"/></g>
+              <use href="#cloud" x="179" y="210" width="42" height="29" color="var(--coffee)"/>
+              <text x="199" y="269" text-anchor="middle" fill="var(--coffee)">bruma</text>
+            </g>
+            <use href="#spark" x="58" y="136" width="32" height="45"/><use href="#spark" x="313" y="225" width="20" height="35"/>
+            <use href="#spark" x="286" y="48" width="16" height="28"/>
+          </svg>
+          <div id="blend" aria-live="polite"></div>
+        </div>
+        <form id="recipeForm">
+          <div id="choices"></div>
+          <div id="customAction"></div>
+        </form>
+      </div>
+      <svg class="wave" aria-hidden="true"><use href="#wave"/></svg>
+    </section>
+    <section id="casa" class="wrap house">
+      <div class="shots">
+        <img src="assets/casa.webp" width="800" height="905" loading="lazy" alt="Interior da Bruma com ladrilhos azuis e bancos de madeira">
+        <img src="assets/barista.webp" width="800" height="905" loading="lazy" alt="Barista desenhando com leite vaporizado sobre espresso">
+      </div>
+      <div>
+        <div class="kicker"><span></span>A nossa casa</div>
+        <h2>Chega mais<span>.</span></h2>
+        <p>A Bruma nasceu pra ser o café da esquina. A gente mói os grãos na hora, assa os pães pela manhã e deixa uma mesa perto da janela pra você ver a rua passar.</p>
+        <dl>
+          <dt>Onde fica</dt><dd>Rua das Nuvens, 42 · Cambuí<br>Campinas, SP <small>(endereço fictício)</small></dd>
+          <dt>Horários</dt><dd>Segunda a sexta, das 7h às 19h<br>Sábado e domingo, das 8h às 17h</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="logo" href="#inicio" aria-label="Bruma Café, voltar ao início"><svg aria-hidden="true"><use href="#cloud"/></svg>bruma</a>
+      <small>Site de demonstração · Pedidos simulados, sem envio ou cobrança.</small>
+      <strong>Feito por UPZEN</strong>
+    </div>
+  </footer>
+  <dialog aria-labelledby="panelTitle" id="panel">
+    <div class="panel-head">
+      <h2 id="panelTitle" tabindex="-1"></h2>
+      <button class="circle" data-action="close" aria-label="Fechar janela"><svg class="icon"><use href="#close"/></svg></button>
+    </div>
+    <div id="panelContent"></div>
+  </dialog>
+</body>
+</html>
